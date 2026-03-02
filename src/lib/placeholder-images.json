@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Criança sorridente brincando em ambiente terapêutico lúdico",
+      "imageUrl": "https://images.unsplash.com/photo-1607211851821-8be3cd6146f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hpbGQlMjBwbGF5aW5nfGVufDB8fHx8MTc3MjQ1NjYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child playing"
+    },
+    {
+      "id": "about-image",
+      "description": "Dra. Débora Duarte - Tia Débora",
+      "imageUrl": "/Deb perfil.jpg",
+      "imageHint": "female therapist"
+    },
+    {
+      "id": "service-1",
+      "description": "Terapia de fala com brinquedos coloridos",
+      "imageUrl": "https://images.unsplash.com/photo-1696527014285-fd0fe136635a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlZHVjYXRpb25hbCUyMHRveXN8ZW58MHx8fHwxNzcyNDU2NjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "educational toys"
+    },
+    {
+      "id": "service-2",
+      "description": "Avaliação auditiva infantil",
+      "imageUrl": "https://images.unsplash.com/photo-1692160756374-6f68339df7cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoZWFyaW5nJTIwYWlkfGVufDB8fHx8MTc3MjQ1NjYwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hearing aid"
+    },
+    {
+      "id": "service-3",
+      "description": "Desenvolvimento da linguagem através da leitura",
+      "imageUrl": "https://images.unsplash.com/photo-1516042438821-0abd7a73c4b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWFkaW5nJTIwa2lkc3xlbnwwfHx8fDE3NzI0NTY2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "reading kids"
+    }
+  ]
+}

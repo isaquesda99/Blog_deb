@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 198 40% 98%;
+    --foreground: 212 20% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 212 20% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 212 20% 20%;
+    --primary: 198 60% 45%; /* Azul Suave */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 160 40% 92%; /* Verde Água */
+    --secondary-foreground: 212 20% 20%;
+    --muted: 198 20% 94%;
+    --muted-foreground: 212 10% 45%;
+    --accent: 35 90% 60%; /* Amarelo Quente Lúdico */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 198 20% 88%;
+    --input: 198 20% 88%;
+    --ring: 198 60% 45%;
+    --radius: 1rem;
+  }
+  .dark {
+    --background: 212 20% 10%;
+    --foreground: 198 40% 98%;
+    --card: 212 20% 12%;
+    --card-foreground: 198 40% 98%;
+    --popover: 212 20% 12%;
+    --popover-foreground: 198 40% 98%;
+    --primary: 198 60% 55%;
+    --primary-foreground: 212 20% 10%;
+    --secondary: 160 40% 20%;
+    --secondary-foreground: 198 40% 98%;
+    --muted: 212 20% 20%;
+    --muted-foreground: 212 10% 70%;
+    --accent: 35 90% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 212 20% 25%;
+    --input: 212 20% 25%;
+    --ring: 198 60% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.font-headline {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-body {
+  font-family: 'PT Sans', sans-serif;
+}

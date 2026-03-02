@@ -1,0 +1,65 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Minimalist desk setup with a notebook and coffee",
+      "imageUrl": "https://picsum.photos/seed/blog-hero/1200/600",
+      "imageHint": "minimalist desk"
+    },
+    {
+      "id": "article-1",
+      "description": "A beautiful sunset over the mountains",
+      "imageUrl": "https://picsum.photos/seed/article1/600/400",
+      "imageHint": "nature mountains"
+    },
+    {
+      "id": "article-2",
+      "description": "Person typing on a modern laptop",
+      "imageUrl": "https://picsum.photos/seed/article2/600/400",
+      "imageHint": "coding workspace"
+    },
+    {
+      "id": "article-3",
+      "description": "A cup of matcha latte on a white table",
+      "imageUrl": "https://picsum.photos/seed/article3/600/400",
+      "imageHint": "aesthetic coffee"
+    },
+    {
+      "id": "insta-1",
+      "description": "Aesthetic street photography",
+      "imageUrl": "https://picsum.photos/seed/insta1/500/500",
+      "imageHint": "street style"
+    },
+    {
+      "id": "insta-2",
+      "description": "Minimalist interior design",
+      "imageUrl": "https://picsum.photos/seed/insta2/500/500",
+      "imageHint": "interior design"
+    },
+    {
+      "id": "insta-3",
+      "description": "Travel photography of a coastal town",
+      "imageUrl": "https://picsum.photos/seed/insta3/500/500",
+      "imageHint": "coastal travel"
+    },
+    {
+      "id": "insta-4",
+      "description": "Macro shot of a plant leaf",
+      "imageUrl": "https://picsum.photos/seed/insta4/500/500",
+      "imageHint": "macro nature"
+    },
+    {
+      "id": "insta-5",
+      "description": "Artistic architecture shot",
+      "imageUrl": "https://picsum.photos/seed/insta5/500/500",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "insta-6",
+      "description": "Daily essentials flatlay",
+      "imageUrl": "https://picsum.photos/seed/insta6/500/500",
+      "imageHint": "flatlay essentials"
+    }
+  ]
+}
